@@ -1,12 +1,8 @@
-<svg width="150" height="150" xmlns="http://www.w3.org/2000/svg">
+<svg width="100" height="100" xmlns="http://www.w3.org/2000/svg">
 
-  <circle cx="75" cy="50" r="40" stroke="none" stroke-width="0" fill="#C585B3" />
-  <path id="lineAC" d="M 50 50 q 10 -25 20 0" stroke="#F8C630" stroke-width="4" fill="none"/>
-  <path id="lineAC" d="M 100 50 q -10 -25 -20 0" stroke="#F8C630" stroke-width="4" fill="none"/>
-  <path id="lineAC" d="M 45 60 q 15 30 30 5 q 15 25 30 -5" stroke="#F8C630" stroke-width="4" fill="none"/>
+  <circle cx="50" cy="50" r="40" stroke="none" stroke-width="0" fill="#C585B3" />
+  <path id="lineAC" d="M 25 50 q 10 -25 20 0" stroke="#F8C630" stroke-width="4" fill="none"/>
+  <path id="lineAC" d="M 75 50 q -10 -25 -20 0" stroke="#F8C630" stroke-width="4" fill="none"/>
+  <path id="lineAC" d="M 20 60 q 15 30 30 5 q 15 25 30 -5" stroke="#F8C630" stroke-width="4" fill="none"/>
 
-  <path id="textline" d="M 10 70 q 60 90 140 -10 " stroke="red" stroke-width="0" fill="none"/>
-  <text style="fill:red;font-size:25px;">
-    <textPath href="#textline" startOffset="10">Hello There!</textPath>
-  </text>
 </svg>

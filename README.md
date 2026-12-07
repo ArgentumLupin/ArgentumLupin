@@ -1,4 +1,4 @@
-<img src="./hello.svg">
+<img src="./hello.svg"> <img src="./img.svg">
 
 ## Languages I know
 - C
